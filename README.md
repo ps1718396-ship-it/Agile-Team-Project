@@ -1,20 +1,20 @@
-#agile team mini project 
+# Agile team mini project 
 
-##project description 
+## project description 
 this project is developed as part of an
 agile practical assignment to understand
 team collaboration and version control
 
-##team members
+## team members
 -student A
 -student B
 -student C
 
-##tools used
+## tools used
 -github
 -agile board
 -markdown
 
-##branching stategy
+## branching stategy
 -main:stable code
 -feature branches:individual features
